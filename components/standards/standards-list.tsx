@@ -31,16 +31,13 @@ export function StandardsList({ rows, selectedCode, freshness }: { rows: Standar
                   )}
                 >
                   <div className="flex items-baseline justify-between gap-3">
-                    <span className={cn("tabular text-body font-medium", selected ? "text-accent" : "text-text-primary")}>{row.standard.code}</span>
-                    <span className="tabular text-body-sm text-text-secondary">
-                      {formatPercent(row.percentMastered)} mastered
-                    </span>
+                    <span className={cn("text-body font-medium", selected ? "text-accent" : "text-text-primary")}>{row.standard.shortName}</span>
+                    <span className="shrink-0 text-body-sm text-text-muted">{row.standard.code}</span>
                   </div>
-                  <span className="text-body-sm text-text-secondary">{row.standard.shortName}</span>
                   <div className="flex items-center gap-3">
-                    <Meter value={row.percentMastered} label={`${row.standard.code}: ${formatPercent(row.percentMastered)} mastered`} />
-                    <span className="tabular w-16 shrink-0 text-right text-body-sm text-text-muted">
-                      {row.masteredCount} of {row.studentCount}
+                    <Meter value={row.percentMastered} label={`${row.standard.shortName}: ${formatPercent(row.percentMastered)} mastered`} />
+                    <span className="shrink-0 whitespace-nowrap text-right text-body-sm text-text-secondary">
+                      <span className="tabular">{row.masteredCount}</span> of <span className="tabular">{row.studentCount}</span> mastered
                     </span>
                   </div>
                 </Link>

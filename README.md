@@ -6,7 +6,7 @@ A mock-data prototype that helps a 5th grade math teacher answer three questions
 2. **Which students need my attention, and why?** (`/`, then `/students/[id]`)
 3. **What should I reteach?** (`/standards`)
 
-The style guide is at `/style-guide`, opened from the settings icon in the header.
+The style guide is at `/style-guide`, opened from Settings at the bottom of the sidebar.
 
 "Waypoint" is a placeholder product name. Change it in `lib/config.ts`.
 

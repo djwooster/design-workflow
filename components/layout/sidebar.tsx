@@ -4,8 +4,9 @@ import { PRODUCT_NAME } from "@/lib/config";
 import type { ClassInfo } from "@/lib/types";
 import { Eyebrow } from "@/components/ui/text";
 import { NavLinks, NavList } from "./nav-links";
+import { SettingsMenu, SettingsMenuButton } from "./settings-menu";
 
-/** Fixed 220px sidebar: wordmark, nav, and the class and teacher in the footer. */
+/** Fixed 220px sidebar: wordmark, nav, then settings and the class and teacher in the footer. */
 export function Sidebar({ classInfo }: { classInfo: ClassInfo }) {
   return (
     <aside className="fixed inset-y-0 left-0 z-10 flex w-sidebar flex-col border-r border-border bg-bg">
@@ -19,6 +20,11 @@ export function Sidebar({ classInfo }: { classInfo: ClassInfo }) {
           <NavLinks />
         </Suspense>
       </nav>
+      <div className="px-3 pb-2">
+        <Suspense fallback={<SettingsMenuButton active={false} />}>
+          <SettingsMenu />
+        </Suspense>
+      </div>
       <div className="border-t border-border px-5 py-4">
         <Eyebrow>Class</Eyebrow>
         <p className="mt-1 text-body font-medium text-text-primary">{classInfo.name}</p>

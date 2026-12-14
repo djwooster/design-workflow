@@ -14,6 +14,7 @@ export const motionTokens = {
   },
   stagger: 0.04,
   enterOffsetY: 8,
+  drawerOffsetX: 24,
 } as const;
 
 export const enterTransition = {
@@ -29,4 +30,5 @@ export const motionSpec = [
   { name: "ease.out", value: `cubic-bezier(${motionTokens.ease.out.join(", ")})`, use: "All motion. No springs, no bounce" },
   { name: "stagger", value: `${motionTokens.stagger}s`, use: "Delay between list items" },
   { name: "enterOffsetY", value: `${motionTokens.enterOffsetY}px`, use: "Entrance slide distance (y 8 → 0)" },
+  { name: "drawerOffsetX", value: `${motionTokens.drawerOffsetX}px`, use: "Drawer slide-in distance from the right" },
 ];

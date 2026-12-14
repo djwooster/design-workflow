@@ -22,9 +22,9 @@ interface DemoRow {
 }
 
 const demoRows: DemoRow[] = [
-  { code: "5.NF.A.1", name: "Adding and subtracting unlike fractions", percent: 41.7, band: "approaching", level: "not-yet" },
-  { code: "5.NBT.B.7", name: "Decimal operations", percent: 72.5, band: "meets", level: "developing" },
-  { code: "5.MD.C.5", name: "Volume of rectangular prisms", percent: 90.3, band: "exceeds", level: "mastered" },
+  { code: "5.NF.A.1", name: "Adding fractions with different denominators", percent: 41.7, band: "approaching", level: "not-yet" },
+  { code: "5.NBT.B.7", name: "Calculating with decimals", percent: 72.5, band: "meets", level: "developing" },
+  { code: "5.MD.C.5", name: "Finding the volume of a box", percent: 90.3, band: "exceeds", level: "mastered" },
 ];
 
 const demoColumns: Column<DemoRow>[] = [

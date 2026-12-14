@@ -9,12 +9,12 @@ import { DataTable, type Column } from "@/components/ui/data-table";
 const columns: Column<StudentStandardMastery>[] = [
   {
     key: "standard",
-    header: "Standard",
-    sortValue: (m) => m.standard.code,
+    header: "Skill",
+    sortValue: (m) => m.standard.shortName,
     render: (m) => (
       <span className="flex flex-col">
-        <span className="tabular text-text-primary">{m.standard.code}</span>
-        <span className="text-body-sm text-text-muted">{m.standard.shortName}</span>
+        <span className="text-text-primary">{m.standard.shortName}</span>
+        <span className="text-body-sm text-text-muted">{m.standard.code}</span>
       </span>
     ),
   },

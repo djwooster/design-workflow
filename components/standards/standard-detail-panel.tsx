@@ -2,7 +2,6 @@ import { formatPercent } from "@/lib/format";
 import type { StandardDetail } from "@/lib/types";
 import { MasteryBadge } from "@/components/ui/badge";
 import { Card, CardBody, CardHeader } from "@/components/ui/card";
-import { Eyebrow } from "@/components/ui/text";
 import { ItemResultsTable } from "./item-results-table";
 import { StudentGroups } from "./student-groups";
 
@@ -19,8 +18,8 @@ export function StandardDetailPanel({ detail }: { detail: StandardDetail }) {
       <Card>
         <CardBody className="flex flex-col gap-4">
           <div>
-            <Eyebrow>{mastery.standard.code}</Eyebrow>
-            <h2 className="mt-1 text-title text-text-primary">{mastery.standard.shortName}</h2>
+            <h2 className="text-title text-text-primary">{mastery.standard.shortName}</h2>
+            <p className="mt-0.5 text-body-sm text-text-muted">Standard {mastery.standard.code}</p>
             <p className="mt-1 max-w-2xl text-body text-text-secondary">{mastery.standard.description}</p>
           </div>
           <dl className="grid grid-cols-2 gap-px overflow-hidden rounded-md border border-border bg-border md:grid-cols-4">

@@ -64,33 +64,33 @@ export const STANDARDS: Standard[] = [
   {
     code: "5.NBT.A.1",
     domain: "NBT",
-    shortName: "Place value relationships",
+    shortName: "Understanding place value",
     description:
       "Recognize that a digit in one place represents 10 times as much as it represents in the place to its right and 1/10 of what it represents in the place to its left.",
   },
   {
     code: "5.NBT.A.3",
     domain: "NBT",
-    shortName: "Reading, writing, and comparing decimals",
+    shortName: "Reading and comparing decimals",
     description: "Read, write, and compare decimals to thousandths.",
   },
   {
     code: "5.NBT.B.5",
     domain: "NBT",
-    shortName: "Multiplying multi-digit whole numbers",
+    shortName: "Multiplying large numbers",
     description: "Fluently multiply multi-digit whole numbers using the standard algorithm.",
   },
   {
     code: "5.NBT.B.7",
     domain: "NBT",
-    shortName: "Decimal operations",
+    shortName: "Calculating with decimals",
     description:
       "Add, subtract, multiply, and divide decimals to hundredths, using models or strategies based on place value.",
   },
   {
     code: "5.NF.A.1",
     domain: "NF",
-    shortName: "Adding and subtracting unlike fractions",
+    shortName: "Adding fractions with different denominators",
     description:
       "Add and subtract fractions with unlike denominators, including mixed numbers, by replacing given fractions with equivalent fractions.",
   },
@@ -103,14 +103,14 @@ export const STANDARDS: Standard[] = [
   {
     code: "5.MD.C.5",
     domain: "MD",
-    shortName: "Volume of rectangular prisms",
+    shortName: "Finding the volume of a box",
     description:
       "Relate volume to multiplication and addition, and solve real-world and mathematical problems involving the volume of right rectangular prisms.",
   },
   {
     code: "5.G.A.2",
     domain: "G",
-    shortName: "Graphing points to solve problems",
+    shortName: "Plotting points on a graph",
     description:
       "Represent real-world and mathematical problems by graphing points in the first quadrant of the coordinate plane, and interpret coordinate values in context.",
   },

@@ -6,12 +6,12 @@ import { PageContainer } from "@/components/layout/page-container";
 import { PageHeader } from "@/components/layout/page-header";
 import { Card, CardHeader } from "@/components/ui/card";
 import { Reveal } from "@/components/ui/motion";
-import { SummaryPanel } from "@/components/ui/summary-panel";
+// import { SummaryPanel } from "@/components/ui/summary-panel";
 import { CURRENT_CLASS_ID } from "@/lib/config";
 import {
   getClass,
   getClassMetrics,
-  getClassSummary,
+  // getClassSummary,
   getLatestWindow,
   getNeedsAttention,
   getProficiencyDistribution,
@@ -20,10 +20,10 @@ import {
 import { formatDate } from "@/lib/format";
 
 export default async function OverviewPage() {
-  const [classInfo, window, summary, metrics, distribution, attention, roster] = await Promise.all([
+  const [classInfo, window, /* summary, */ metrics, distribution, attention, roster] = await Promise.all([
     getClass(CURRENT_CLASS_ID),
     getLatestWindow(),
-    getClassSummary(CURRENT_CLASS_ID),
+    // getClassSummary(CURRENT_CLASS_ID),
     getClassMetrics(CURRENT_CLASS_ID),
     getProficiencyDistribution(CURRENT_CLASS_ID),
     getNeedsAttention(CURRENT_CLASS_ID),
@@ -38,7 +38,8 @@ export default async function OverviewPage() {
       />
 
       <Reveal className="flex flex-col gap-4">
-        <SummaryPanel summary={summary} eyebrow="Class summary" />
+        {/* Class summary hidden for now. Restore by uncommenting (and the getClassSummary call above).
+        <SummaryPanel summary={summary} eyebrow="Class summary" /> */}
         <HeadlineMetrics metrics={metrics} />
       </Reveal>
 
